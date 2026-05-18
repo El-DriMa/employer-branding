@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="question_choice">
+    <question_choice action="INSERT_OR_UPDATE">
+        <inactive>false</inactive>
+        <order>100</order>
+        <published_ref/>
+        <question display_value="Platform">03a328f383bcc3502b2be5e0deaad3a4</question>
+        <sys_class_name>question_choice</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-05-18 14:13:23</sys_created_on>
+        <sys_id>68e3203783bcc3502b2be5e0deaad365</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_scope display_value="Employer Branding">23cebf2e837ccb102b2be5e0deaad3ef</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-05-18 14:13:23</sys_updated_on>
+        <text>Linkedin</text>
+        <value>linkedin</value>
+    </question_choice>
+    <fx_price action="delete_multiple" query="id=68e3203783bcc3502b2be5e0deaad365"/>
+</record_update>

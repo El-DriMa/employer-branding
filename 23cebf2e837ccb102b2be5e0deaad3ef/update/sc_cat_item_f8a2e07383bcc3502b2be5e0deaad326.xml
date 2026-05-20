@@ -9,13 +9,13 @@
         <checked_out>false</checked_out>
         <cost>0</cost>
         <custom_cart/>
-        <delivery_plan display_value="DEFAULT">523da512c611228900811a37c97c2014</delivery_plan>
+        <delivery_plan/>
         <delivery_plan_script/>
         <delivery_time>1970-01-03 00:00:00</delivery_time>
         <description/>
         <display_price_property>non_zero</display_price_property>
         <entitlement_script/>
-        <flow_designer_flow/>
+        <flow_designer_flow display_value="Create EB Request from Catalog Item">1505a8b783bcc3502b2be5e0deaad357</flow_designer_flow>
         <fulfillment_automation_level>unspecified</fulfillment_automation_level>
         <group display_value="Oskar's Team" name="Oskar's Team">4da57b57837843502b2be5e0deaad3e8</group>
         <hide_sp>false</hide_sp>
@@ -30,7 +30,7 @@
         <mobile_picture/>
         <mobile_picture_type>use_desktop_picture</mobile_picture_type>
         <model/>
-        <name>Request Submission</name>
+        <name>Social Media Post Request</name>
         <no_attachment_v2>false</no_attachment_v2>
         <no_cart>false</no_cart>
         <no_cart_v2>true</no_cart_v2>
@@ -59,7 +59,7 @@
         <sc_ic_item_staging/>
         <sc_ic_version/>
         <sc_template/>
-        <short_description/>
+        <short_description>Submit a request for creating and publishing social media content across selected platforms, including post type, schedule, and content details.</short_description>
         <show_variable_help_on_load>false</show_variable_help_on_load>
         <start_closed>false</start_closed>
         <state>published</state>
@@ -67,21 +67,21 @@
         <sys_created_by>admin</sys_created_by>
         <sys_created_on>2026-05-18 14:09:43</sys_created_on>
         <sys_id>f8a2e07383bcc3502b2be5e0deaad326</sys_id>
-        <sys_mod_count>3</sys_mod_count>
-        <sys_name>Request Submission</sys_name>
+        <sys_mod_count>6</sys_mod_count>
+        <sys_name>Social Media Post Request</sys_name>
         <sys_package display_value="Employer Branding" source="x_2005341_employ_0">23cebf2e837ccb102b2be5e0deaad3ef</sys_package>
         <sys_policy/>
         <sys_scope display_value="Employer Branding">23cebf2e837ccb102b2be5e0deaad3ef</sys_scope>
         <sys_update_name>sc_cat_item_f8a2e07383bcc3502b2be5e0deaad326</sys_update_name>
         <sys_updated_by>admin</sys_updated_by>
-        <sys_updated_on>2026-05-18 14:17:34</sys_updated_on>
+        <sys_updated_on>2026-05-20 08:35:25</sys_updated_on>
         <taxonomy_topic/>
         <template/>
         <template_manager_roles/>
         <type>item</type>
         <use_sc_layout>true</use_sc_layout>
         <vendor/>
-        <version>2</version>
+        <version>4</version>
         <visible_bundle>true</visible_bundle>
         <visible_guide>true</visible_guide>
         <visible_standalone>true</visible_standalone>

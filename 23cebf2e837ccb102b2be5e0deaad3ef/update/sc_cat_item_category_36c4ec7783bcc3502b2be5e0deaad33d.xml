@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?><record_update table="sc_cat_item_category">
     <sc_cat_item_category action="INSERT_OR_UPDATE">
-        <sc_cat_item display_value="Request Submission">f8a2e07383bcc3502b2be5e0deaad326</sc_cat_item>
+        <sc_cat_item display_value="Social Media Post Request">f8a2e07383bcc3502b2be5e0deaad326</sc_cat_item>
         <sc_category display_value="Employer Branding Services">c37360f383bcc3502b2be5e0deaad3bf</sc_category>
         <sys_class_name>sc_cat_item_category</sys_class_name>
         <sys_created_by>admin</sys_created_by>

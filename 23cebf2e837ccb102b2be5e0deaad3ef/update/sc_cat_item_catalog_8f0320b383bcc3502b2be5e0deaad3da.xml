@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?><record_update table="sc_cat_item_catalog">
     <sc_cat_item_catalog action="INSERT_OR_UPDATE">
-        <sc_cat_item display_value="Request Submission">f8a2e07383bcc3502b2be5e0deaad326</sc_cat_item>
+        <sc_cat_item display_value="Social Media Post Request">f8a2e07383bcc3502b2be5e0deaad326</sc_cat_item>
         <sc_catalog display_value="4Dot Services">cdb8b721836803102b2be5e0deaad3e3</sc_catalog>
         <sys_class_name>sc_cat_item_catalog</sys_class_name>
         <sys_created_by>admin</sys_created_by>

@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="par_dashboard_widget">
+    <par_dashboard_widget action="DELETE">
+        <canvas display_value="">b9d001b4838dcb502b2be5e0deaad363</canvas>
+        <component display_value="Horizontal bar">85855283b7e03010097cb81cde11a91d</component>
+        <component_props>{"selectedElements":[],"configVersion":"23.0.0-ci-SNAPSHOT","chartVariation":"stacked","yAxisPosition":"bottom","yAxisShowGrid":true,"xAxisWrapLabels":false,"xAxisMaxLabelSize":100,"showClosestSeriesOnHover":true,"xAxisTruncationType":"end","yAxisStyle":"clean","showLegend":true,"showLegendValue":false,"legendPosition":"bottom","legendHorizontalAlignment":"center","legendExpandToFit":false,"showDataLabels":false,"dataLabelPosition":"middle","showStackedValues":"none","showOverlappingLabels":false,"yAxisHidden":false,"xAxisHidden":false,"colorConfig":{"type":"default"},"newReporting":false,"enableAddZerosAtApi":true,"additionalGroupByConfig":[],"dataSources":[{"isDatabaseView":false,"allowRealTime":true,"label":"EB Post","sourceType":"table","tableOrViewName":"x_2005341_employ_0_eb_post","filterQuery":"","preferredVisualizations":["d24d53f60350de7a652caf3188a46ed2"],"id":"dGFibGV4XzIwMDUzNDFfZW1wbG95XzBfZWJfcG9zdDE3NzkzODk0OTA3ODU=","dataCategories":["trend","group","simple"]}],"showHeader":true,"showTotalAggregate":false,"showSubAggregate":false,"showFirstGroupAggregate":false,"showSecondGroupAggregate":false,"hideMatrixAggregate":false,"wrapTitle":false,"showLoadingIndicator":false,"showHeaderSeparator":false,"contextMenuActions":[],"headerTitle":"EB Posts by Final Platform","headingLevel":2,"showBorder":true,"bareBorder":false,"telemetry":null,"showDataPassthrough":false,"showAdditionalGroupBySelector":false,"allowAdditionalGroupByPerMetric":false,"metrics":[{"dataSource":"dGFibGV4XzIwMDUzNDFfZW1wbG95XzBfZWJfcG9zdDE3NzkzODk0OTA3ODU=","id":"ZEdGaWJHVjRYekl3TURVek5ERmZaVzF3Ykc5NVh6QmZaV0pmY0c5emRERTNOemt6T0RrME9UQTNPRFU9MTc3OTM4OTQ5MjkyNw==","aggregateFunction":"COUNT","numberFormat":{"customFormat":false},"axisId":"primary"}],"groupBy":[{"groupBy":[{"dataSource":"dGFibGV4XzIwMDUzNDFfZW1wbG95XzBfZWJfcG9zdDE3NzkzODk0OTA3ODU=","groupByField":"platform","isRange":false,"isChoice":true,"isPaBucket":false}],"maxNumberOfGroups":"ALL","numberOfGroupsBasedOn":"NO_OF_GROUP_BASED_ON_PER_METRIC","showOthers":false,"disableRanges":false}],"filterPerMetric":[],"sortBy":"value","sortByOrder":"desc","trendBy":null,"showChange":false,"showChangePercentage":false,"showTarget":false,"showForecast":false,"showForecastRange":false,"showTrend":false,"showConfidenceBand":false,"showGapPercentage":false,"showSparkline":false,"showMetricLabel":false,"showThreshold":false,"showComment":false,"followFilters":true,"showFilterIcon":true,"enableRealTimeUpdate":false,"enableDrilldown":true,"enableClickAndStay":false,"showDataTable":false,"enableCustomEmptyState":false,"componentId":"dg0996vk","emptyStateIllustration":"no-data","emptyStateHeading":"No data available.","emptyStateHeadingLevel":3,"emptyStateContent":"There are no scores available for the selected criteria. Contact your admin for more info.","emptyStateAlignment":"vertical-centered","refreshFrequency":null,"hideDevSettings":false,"configPropModifiers":{},"filterConfigurations":"@state.parFilters","showMaximumRange":false,"allowChangeDateRange":false,"showDateRangeByDefault":false,"applyDateRange":false,"numberOfPeriods":3,"showAbsolutePeriod":false,"scoreType":null,"showChangeFrom":"previous","useCurrentDateForEnd":false,"period":"M","useDataCache":false,"cacheExpirationTime":0,"showCacheTime":true,"dateFormat":"default","showRefresh":true,"showFilterAsSeparateSeries":false,"userInfo":"@context.session.user","sharedContext":{},"colors":{}}</component_props>
+        <h>12</h>
+        <name/>
+        <stored_component/>
+        <sys_class_name>par_dashboard_widget</sys_class_name>
+        <sys_created_by>aleksandra2</sys_created_by>
+        <sys_created_on>2026-05-21 18:53:49</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>bdd045b8838dcb502b2be5e0deaad3ed</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_overrides/>
+        <sys_package display_value="Employer Branding" source="x_2005341_employ_0">23cebf2e837ccb102b2be5e0deaad3ef</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Employer Branding">23cebf2e837ccb102b2be5e0deaad3ef</sys_scope>
+        <sys_update_name>par_dashboard_widget_bdd045b8838dcb502b2be5e0deaad3ed</sys_update_name>
+        <sys_updated_by>aleksandra2</sys_updated_by>
+        <sys_updated_on>2026-05-21 18:53:49</sys_updated_on>
+        <visualization/>
+        <w>12</w>
+        <widget_props/>
+        <x>36</x>
+        <y>0</y>
+    </par_dashboard_widget>
+    <sys_update_version action="INSERT_OR_UPDATE">
+        <action>DELETE</action>
+        <application display_value="Employer Branding">23cebf2e837ccb102b2be5e0deaad3ef</application>
+        <file_path/>
+        <instance_id>20b09fcc1b35b590c84543f4bd4bcbb2</instance_id>
+        <instance_name>dev181809</instance_name>
+        <name>par_dashboard_widget_bdd045b8838dcb502b2be5e0deaad3ed</name>
+        <payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="par_dashboard_widget"><par_dashboard_widget action="INSERT_OR_UPDATE"><canvas display_value="">b9d001b4838dcb502b2be5e0deaad363</canvas><component display_value="Horizontal bar">85855283b7e03010097cb81cde11a91d</component><component_props>{"selectedElements":[],"configVersion":"23.0.0-ci-SNAPSHOT","chartVariation":"stacked","yAxisPosition":"bottom","yAxisShowGrid":true,"xAxisWrapLabels":false,"xAxisMaxLabelSize":100,"showClosestSeriesOnHover":true,"xAxisTruncationType":"end","yAxisStyle":"clean","showLegend":true,"showLegendValue":false,"legendPosition":"bottom","legendHorizontalAlignment":"center","legendExpandToFit":false,"showDataLabels":false,"dataLabelPosition":"middle","showStackedValues":"none","showOverlappingLabels":false,"yAxisHidden":false,"xAxisHidden":false,"colorConfig":{"type":"default"},"newReporting":false,"enableAddZerosAtApi":true,"additionalGroupByConfig":[],"dataSources":[{"isDatabaseView":false,"allowRealTime":true,"label":"EB Post","sourceType":"table","tableOrViewName":"x_2005341_employ_0_eb_post","filterQuery":"","preferredVisualizations":["d24d53f60350de7a652caf3188a46ed2"],"id":"dGFibGV4XzIwMDUzNDFfZW1wbG95XzBfZWJfcG9zdDE3NzkzODk0OTA3ODU=","dataCategories":["trend","group","simple"]}],"showHeader":true,"showTotalAggregate":false,"showSubAggregate":false,"showFirstGroupAggregate":false,"showSecondGroupAggregate":false,"hideMatrixAggregate":false,"wrapTitle":false,"showLoadingIndicator":false,"showHeaderSeparator":false,"contextMenuActions":[],"headerTitle":"EB Posts by Final Platform","headingLevel":2,"showBorder":true,"bareBorder":false,"telemetry":null,"showDataPassthrough":false,"showAdditionalGroupBySelector":false,"allowAdditionalGroupByPerMetric":false,"metrics":[{"dataSource":"dGFibGV4XzIwMDUzNDFfZW1wbG95XzBfZWJfcG9zdDE3NzkzODk0OTA3ODU=","id":"ZEdGaWJHVjRYekl3TURVek5ERmZaVzF3Ykc5NVh6QmZaV0pmY0c5emRERTNOemt6T0RrME9UQTNPRFU9MTc3OTM4OTQ5MjkyNw==","aggregateFunction":"COUNT","numberFormat":{"customFormat":false},"axisId":"primary"}],"groupBy":[{"groupBy":[{"dataSource":"dGFibGV4XzIwMDUzNDFfZW1wbG95XzBfZWJfcG9zdDE3NzkzODk0OTA3ODU=","groupByField":"platform","isRange":false,"isChoice":true,"isPaBucket":false}],"maxNumberOfGroups":"ALL","numberOfGroupsBasedOn":"NO_OF_GROUP_BASED_ON_PER_METRIC","showOthers":false,"disableRanges":false}],"filterPerMetric":[],"sortBy":"value","sortByOrder":"desc","trendBy":null,"showChange":false,"showChangePercentage":false,"showTarget":false,"showForecast":false,"showForecastRange":false,"showTrend":false,"showConfidenceBand":false,"showGapPercentage":false,"showSparkline":false,"showMetricLabel":false,"showThreshold":false,"showComment":false,"followFilters":true,"showFilterIcon":true,"enableRealTimeUpdate":false,"enableDrilldown":true,"enableClickAndStay":false,"showDataTable":false,"enableCustomEmptyState":false,"componentId":"dg0996vk","emptyStateIllustration":"no-data","emptyStateHeading":"No data available.","emptyStateHeadingLevel":3,"emptyStateContent":"There are no scores available for the selected criteria. Contact your admin for more info.","emptyStateAlignment":"vertical-centered","refreshFrequency":null,"hideDevSettings":false,"configPropModifiers":{},"filterConfigurations":"@state.parFilters","showMaximumRange":false,"allowChangeDateRange":false,"showDateRangeByDefault":false,"applyDateRange":false,"numberOfPeriods":3,"showAbsolutePeriod":false,"scoreType":null,"showChangeFrom":"previous","useCurrentDateForEnd":false,"period":"M","useDataCache":false,"cacheExpirationTime":0,"showCacheTime":true,"dateFormat":"default","showRefresh":true,"showFilterAsSeparateSeries":false,"userInfo":"@context.session.user","sharedContext":{},"colors":{}}</component_props><h>12</h><name/><stored_component/><sys_class_name>par_dashboard_widget</sys_class_name><sys_created_by>aleksandra2</sys_created_by><sys_created_on>2026-05-21 18:53:49</sys_created_on><sys_domain>global</sys_domain><sys_domain_path>/</sys_domain_path><sys_id>bdd045b8838dcb502b2be5e0deaad3ed</sys_id><sys_mod_count>0</sys_mod_count><sys_name/><sys_overrides/><sys_package display_value="Employer Branding" source="x_2005341_employ_0">23cebf2e837ccb102b2be5e0deaad3ef</sys_package><sys_policy/><sys_scope display_value="Employer Branding">23cebf2e837ccb102b2be5e0deaad3ef</sys_scope><sys_update_name>par_dashboard_widget_bdd045b8838dcb502b2be5e0deaad3ed</sys_update_name><sys_updated_by>aleksandra2</sys_updated_by><sys_updated_on>2026-05-21 18:53:49</sys_updated_on><visualization/><w>12</w><widget_props/><x>36</x><y>0</y></par_dashboard_widget></record_update>]]></payload>
+        <payload_hash>1532156161</payload_hash>
+        <record_name/>
+        <reverted_from/>
+        <source>afcebf2e837ccb102b2be5e0deaad3f7</source>
+        <source_table>sys_update_set</source_table>
+        <state>previous</state>
+        <sys_created_by>aleksandra2</sys_created_by>
+        <sys_created_on>2026-05-21 18:53:49</sys_created_on>
+        <sys_id>f1d045b8838dcb502b2be5e0deaad3f1</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_recorded_at>19e4be3061c0000001</sys_recorded_at>
+        <sys_updated_by>aleksandra2</sys_updated_by>
+        <sys_updated_on>2026-05-21 18:53:49</sys_updated_on>
+        <type>PAR Dashboard Widget</type>
+        <update_guid>b1d045b8788dcb50de6e493ac27f58f0</update_guid>
+        <update_guid_history>b1d045b8788dcb50de6e493ac27f58f0:1532156161</update_guid_history>
+    </sys_update_version>
+    <sys_metadata_delete action="INSERT_OR_UPDATE">
+        <sys_audit_delete display_value="">42d085b8838dcb502b2be5e0deaad3a7</sys_audit_delete>
+        <sys_class_name>sys_metadata_delete</sys_class_name>
+        <sys_created_by>aleksandra2</sys_created_by>
+        <sys_created_on>2026-05-21 18:53:50</sys_created_on>
+        <sys_db_object display_value="" name="par_dashboard_widget">par_dashboard_widget</sys_db_object>
+        <sys_id>64e021454e9941e282f63f4687ff2921</sys_id>
+        <sys_metadata>bdd045b8838dcb502b2be5e0deaad3ed</sys_metadata>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package display_value="Employer Branding" source="x_2005341_employ_0">23cebf2e837ccb102b2be5e0deaad3ef</sys_package>
+        <sys_parent/>
+        <sys_policy/>
+        <sys_scope display_value="Employer Branding">23cebf2e837ccb102b2be5e0deaad3ef</sys_scope>
+        <sys_scope_delete display_value="">5f8f98f845d74c5081665962d2c2bcc4</sys_scope_delete>
+        <sys_update_name>par_dashboard_widget_bdd045b8838dcb502b2be5e0deaad3ed</sys_update_name>
+        <sys_update_version display_value="par_dashboard_widget_bdd045b8838dcb502b2be5e0deaad3ed">f1d045b8838dcb502b2be5e0deaad3f1</sys_update_version>
+        <sys_updated_by>aleksandra2</sys_updated_by>
+        <sys_updated_on>2026-05-21 18:53:50</sys_updated_on>
+    </sys_metadata_delete>
+</record_update>

@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sc_category">
+    <sc_category action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <description>Requests for social media post creation, scheduling, and publishing</description>
+        <entitlement_script/>
+        <header_icon/>
+        <homepage_image/>
+        <homepage_renderer display_value="Category Items">47ebe8aa3742300054b6a3549dbe5dfa</homepage_renderer>
+        <icon/>
+        <image/>
+        <location/>
+        <mobile_hide_description>false</mobile_hide_description>
+        <mobile_picture/>
+        <mobile_subcategory_render_type>list</mobile_subcategory_render_type>
+        <module/>
+        <order>0</order>
+        <parent/>
+        <roles/>
+        <sc_catalog display_value="Employer Branding Services">46ff2b1b833843502b2be5e0deaad343</sc_catalog>
+        <sys_class_name>sc_category</sys_class_name>
+        <sys_created_by>halima.h</sys_created_by>
+        <sys_created_on>2026-05-17 15:49:30</sys_created_on>
+        <sys_id>3830335b833843502b2be5e0deaad312</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>Social Media Requests</sys_name>
+        <sys_package display_value="Employer Branding" source="x_2005341_employ_0">23cebf2e837ccb102b2be5e0deaad3ef</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Employer Branding">23cebf2e837ccb102b2be5e0deaad3ef</sys_scope>
+        <sys_update_name>sc_category_3830335b833843502b2be5e0deaad312</sys_update_name>
+        <sys_updated_by>halima.h</sys_updated_by>
+        <sys_updated_on>2026-05-17 15:49:30</sys_updated_on>
+        <title>Social Media Requests</title>
+    </sc_category>
+    <sys_translated_text action="delete_multiple" query="documentkey=3830335b833843502b2be5e0deaad312"/>
+</record_update>

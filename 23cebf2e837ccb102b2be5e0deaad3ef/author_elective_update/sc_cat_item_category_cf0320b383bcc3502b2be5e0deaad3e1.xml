@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sc_cat_item_category">
+    <sc_cat_item_category action="DELETE">
+        <sc_cat_item display_value="Request Submission">f8a2e07383bcc3502b2be5e0deaad326</sc_cat_item>
+        <sc_category display_value="Requests">a4e2e87383bcc3502b2be5e0deaad374</sc_category>
+        <sys_class_name>sc_cat_item_category</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-05-18 14:09:44</sys_created_on>
+        <sys_id>cf0320b383bcc3502b2be5e0deaad3e1</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>Requests.Request Submission</sys_name>
+        <sys_package display_value="Employer Branding" source="x_2005341_employ_0">23cebf2e837ccb102b2be5e0deaad3ef</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Employer Branding">23cebf2e837ccb102b2be5e0deaad3ef</sys_scope>
+        <sys_update_name>sc_cat_item_category_cf0320b383bcc3502b2be5e0deaad3e1</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-05-18 14:09:44</sys_updated_on>
+    </sc_cat_item_category>
+    <sys_update_version action="INSERT_OR_UPDATE">
+        <action>DELETE</action>
+        <application display_value="Employer Branding">23cebf2e837ccb102b2be5e0deaad3ef</application>
+        <file_path/>
+        <instance_id>20b09fcc1b35b590c84543f4bd4bcbb2</instance_id>
+        <instance_name>dev181809</instance_name>
+        <name>sc_cat_item_category_cf0320b383bcc3502b2be5e0deaad3e1</name>
+        <payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update table="sc_cat_item_category"><sc_cat_item_category action="DELETE"><sc_cat_item display_value="Request Submission">f8a2e07383bcc3502b2be5e0deaad326</sc_cat_item><sc_category display_value="Requests">a4e2e87383bcc3502b2be5e0deaad374</sc_category><sys_class_name>sc_cat_item_category</sys_class_name><sys_created_by>admin</sys_created_by><sys_created_on>2026-05-18 14:09:44</sys_created_on><sys_id>cf0320b383bcc3502b2be5e0deaad3e1</sys_id><sys_mod_count>0</sys_mod_count><sys_name>Requests.Request Submission</sys_name><sys_package display_value="Employer Branding" source="x_2005341_employ_0">23cebf2e837ccb102b2be5e0deaad3ef</sys_package><sys_policy/><sys_scope display_value="Employer Branding">23cebf2e837ccb102b2be5e0deaad3ef</sys_scope><sys_update_name>sc_cat_item_category_cf0320b383bcc3502b2be5e0deaad3e1</sys_update_name><sys_updated_by>admin</sys_updated_by><sys_updated_on>2026-05-18 14:09:44</sys_updated_on></sc_cat_item_category></record_update>]]></payload>
+        <payload_hash>1641764946</payload_hash>
+        <record_name>Requests.Request Submission</record_name>
+        <reverted_from/>
+        <source>55d420b783bcc3502b2be5e0deaad3de</source>
+        <source_table>sys_update_set</source_table>
+        <state>current</state>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-05-18 14:17:33</sys_created_on>
+        <sys_id>a5d460b783bcc3502b2be5e0deaad317</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_recorded_at>19e3b7300cc0000001</sys_recorded_at>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-05-18 14:17:33</sys_updated_on>
+        <type>Catalog Item Category</type>
+        <update_guid>61d460b7b6bcc3508d13a383f11dc216</update_guid>
+        <update_guid_history>61d460b7b6bcc3508d13a383f11dc216:1641764946,0f0320b3d8bcc350d902f7def0d6bcf3:730076230</update_guid_history>
+    </sys_update_version>
+    <sys_metadata_delete action="INSERT_OR_UPDATE">
+        <sys_audit_delete display_value="Requests.Request Submission">6dd460b783bcc3502b2be5e0deaad318</sys_audit_delete>
+        <sys_class_name>sys_metadata_delete</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-05-18 14:17:33</sys_created_on>
+        <sys_db_object display_value="" name="sc_cat_item_category">sc_cat_item_category</sys_db_object>
+        <sys_id>024a828610a94c008d774fc48c459900</sys_id>
+        <sys_metadata>cf0320b383bcc3502b2be5e0deaad3e1</sys_metadata>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>Requests.Request Submission</sys_name>
+        <sys_package display_value="Employer Branding" source="x_2005341_employ_0">23cebf2e837ccb102b2be5e0deaad3ef</sys_package>
+        <sys_parent/>
+        <sys_policy/>
+        <sys_scope display_value="Employer Branding">23cebf2e837ccb102b2be5e0deaad3ef</sys_scope>
+        <sys_scope_delete display_value="">5f8f98f845d74c5081665962d2c2bcc4</sys_scope_delete>
+        <sys_update_name>sc_cat_item_category_cf0320b383bcc3502b2be5e0deaad3e1</sys_update_name>
+        <sys_update_version display_value="sc_cat_item_category_cf0320b383bcc3502b2be5e0deaad3e1">a5d460b783bcc3502b2be5e0deaad317</sys_update_version>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-05-18 14:17:33</sys_updated_on>
+    </sys_metadata_delete>
+</record_update>

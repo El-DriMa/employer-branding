@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_number">
+    <sys_number action="INSERT_OR_UPDATE">
+        <category display_value="" name="x_2005341_employ_0_eb_request">x_2005341_employ_0_eb_request</category>
+        <maximum_digits>7</maximum_digits>
+        <number>1000</number>
+        <prefix>EBR</prefix>
+        <sys_class_name>sys_number</sys_class_name>
+        <sys_created_by>halima.h</sys_created_by>
+        <sys_created_on>2026-05-17 15:57:28</sys_created_on>
+        <sys_id>ab12735f833843502b2be5e0deaad34a</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>EBR</sys_name>
+        <sys_package display_value="Employer Branding" source="x_2005341_employ_0">23cebf2e837ccb102b2be5e0deaad3ef</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Employer Branding">23cebf2e837ccb102b2be5e0deaad3ef</sys_scope>
+        <sys_update_name>sys_number_ab12735f833843502b2be5e0deaad34a</sys_update_name>
+        <sys_updated_by>halima.h</sys_updated_by>
+        <sys_updated_on>2026-05-17 15:57:28</sys_updated_on>
+    </sys_number>
+</record_update>

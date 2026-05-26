@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="sys_ux_applicability">
+    <sys_ux_applicability action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <api_name>x_2005341_employ_0.Audience for app employer-branding</api_name>
+        <description/>
+        <name>Audience for app employer-branding</name>
+        <role_names/>
+        <roles>ebceff2e837ccb102b2be5e0deaad301,f6eb58b3837cc3502b2be5e0deaad3f3,c98c5cf3837cc3502b2be5e0deaad3b0,bd5cd4f3837cc3502b2be5e0deaad3f2,ef9c5037837cc3502b2be5e0deaad3b3,a7ceff2e837ccb102b2be5e0deaad30f</roles>
+        <sys_class_name>sys_ux_applicability</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-05-19 13:57:33</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>52d9654c834587502b2be5e0deaad326</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>Audience for app employer-branding</sys_name>
+        <sys_overrides/>
+        <sys_package display_value="Employer Branding" source="x_2005341_employ_0">23cebf2e837ccb102b2be5e0deaad3ef</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Employer Branding">23cebf2e837ccb102b2be5e0deaad3ef</sys_scope>
+        <sys_update_name>sys_ux_applicability_52d9654c834587502b2be5e0deaad326</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-05-19 13:57:33</sys_updated_on>
+    </sys_ux_applicability>
+</record_update>

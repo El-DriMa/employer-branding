@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element audit="true" db_object_id="1f12735f833843502b2be5e0deaad317" label="EB Request" max_length="40" name="x_2005341_employ_0_eb_request" text_index="true" type="collection">
+        <element choice="3" label="Request state" mandatory="true" max_length="40" name="request_state" type="choice">
+            <choice>
+                <element inactive_on_update="false" label="Scheduled" sequence="5" value="scheduled"/>
+                <element inactive_on_update="false" label="Approved" sequence="3" value="approved"/>
+                <element inactive_on_update="false" label="Assigned" sequence="1" value="assigned"/>
+                <element inactive_on_update="false" label="Cancelled" sequence="7" value="cancelled"/>
+                <element inactive_on_update="false" label="Published" sequence="6" value="published"/>
+                <element inactive_on_update="false" label="Submitted" sequence="0" value="submitted"/>
+                <element inactive_on_update="false" label="Rejected" sequence="4" value="rejected"/>
+                <element inactive_on_update="false" label="In Progress" sequence="2" value="in_progress"/>
+            </choice>
+        </element>
+        <element attributes="edge_encryption_enabled=true" choice="1" label="Approval" max_length="40" name="approval" type="string">
+            <choice>
+                <element inactive_on_update="false" label="Not Requested" value="not_requested"/>
+                <element inactive_on_update="false" label="Rejected" value="rejected"/>
+                <element inactive_on_update="false" label="Approved" value="approved"/>
+                <element inactive_on_update="false" label="Requested" value="requested"/>
+            </choice>
+        </element>
+        <element choice="3" label="Post type" mandatory="true" max_length="40" name="post_type" type="choice">
+            <choice>
+                <element inactive_on_update="false" label="Text" sequence="0" value="text"/>
+                <element inactive_on_update="false" label="Photo" sequence="1" value="photo"/>
+                <element inactive_on_update="false" label="Video" sequence="2" value="video"/>
+            </choice>
+        </element>
+        <element choice="3" label="Platform" mandatory="true" max_length="40" name="platform" type="choice">
+            <choice>
+                <element inactive_on_update="false" label="Instagram" sequence="3" value="instagram"/>
+                <element inactive_on_update="false" label="Facebook" sequence="1" value="facebook"/>
+                <element inactive_on_update="false" label="Linkedin" sequence="0" value="linkedin"/>
+                <element inactive_on_update="false" label="Twitter" sequence="2" value="twitter"/>
+            </choice>
+        </element>
+        <element label="Desired publication date/time" mandatory="true" max_length="40" name="desired_publication_date_time" type="glide_date_time"/>
+        <element attributes="edge_encryption_enabled=true" default="javascript:global.getNextObjNumberPadded();" label="Number" mandatory="true" max_length="40" name="number" type="string"/>
+        <element label="Content details" max_length="4000" name="content_details" type="string"/>
+        <element label="Assigned to" max_length="32" name="assigned_to" reference="sys_user" type="reference"/>
+        <element label="Requested by" max_length="32" name="requested_for" reference="sys_user" type="reference"/>
+        <index name="index">
+            <element name="assigned_to"/>
+        </index>
+        <index name="index2">
+            <element name="requested_for"/>
+        </index>
+    </element>
+</database>

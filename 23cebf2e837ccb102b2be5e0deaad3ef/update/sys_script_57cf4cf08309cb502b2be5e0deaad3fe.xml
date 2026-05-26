@@ -1,0 +1,83 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="sys_script">
+    <sys_script action="INSERT_OR_UPDATE">
+        <abort_action>false</abort_action>
+        <access>package_private</access>
+        <action_delete>false</action_delete>
+        <action_insert>false</action_insert>
+        <action_query>false</action_query>
+        <action_update>true</action_update>
+        <active>true</active>
+        <add_message>false</add_message>
+        <advanced>true</advanced>
+        <change_fields>false</change_fields>
+        <client_callable>false</client_callable>
+        <collection>x_2005341_employ_0_eb_request</collection>
+        <condition/>
+        <description/>
+        <execute_function>false</execute_function>
+        <filter_condition table="x_2005341_employ_0_eb_request">request_stateCHANGESTOapproved^EQ<item display_value="Approved" endquery="false" field="request_state" goto="false" newquery="false" operator="CHANGESTO" or="false" value="approved"/>
+            <item endquery="true" field="" goto="false" newquery="false" operator="=" or="false" value=""/>
+        </filter_condition>
+        <is_rest>false</is_rest>
+        <message/>
+        <name>EB Check Scheduling Conflict</name>
+        <order>100</order>
+        <priority>100</priority>
+        <rest_method/>
+        <rest_method_text/>
+        <rest_service/>
+        <rest_service_text/>
+        <rest_variables/>
+        <role_conditions/>
+        <script><![CDATA[(function executeRule(current, previous) {
+
+    if (!current.platform || !current.desired_publication_date_time) {
+        return;
+    }
+
+    var targetTime = new GlideDateTime(current.desired_publication_date_time.getValue());
+    if (!targetTime.isValid()) {
+        return;
+    }
+    
+    var oneHourBefore = new GlideDateTime(targetTime);
+    oneHourBefore.addSeconds(-3600);
+    
+    var oneHourAfter = new GlideDateTime(targetTime);
+    oneHourAfter.addSeconds(3600);
+
+    var gr = new GlideRecord('x_2005341_employ_0_eb_post'); 
+    gr.addQuery('platform', current.platform);
+    gr.addQuery('scheduled_publish_date', '>=', oneHourBefore.getValue());
+    gr.addQuery('scheduled_publish_date', '<=', oneHourAfter.getValue());
+    
+    gr.query();
+
+    if (gr.hasNext()) {
+        gs.addErrorMessage("Conflict! Another post is already scheduled on " + current.platform.getDisplayValue() + " within a 1-hour window.");
+        current.request_state = 'scheduled'; 
+        current.setAbortAction(true);  
+        return; 
+    }
+
+})(current, previous);]]></script>
+        <sys_class_name>sys_script</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-05-21 15:25:50</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>57cf4cf08309cb502b2be5e0deaad3fe</sys_id>
+        <sys_mod_count>16</sys_mod_count>
+        <sys_name>EB Check Scheduling Conflict</sys_name>
+        <sys_overrides/>
+        <sys_package display_value="Employer Branding" source="x_2005341_employ_0">23cebf2e837ccb102b2be5e0deaad3ef</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Employer Branding">23cebf2e837ccb102b2be5e0deaad3ef</sys_scope>
+        <sys_update_name>sys_script_57cf4cf08309cb502b2be5e0deaad3fe</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-05-24 16:07:46</sys_updated_on>
+        <template/>
+        <when>before</when>
+    </sys_script>
+    <sys_translated_text action="delete_multiple" query="documentkey=57cf4cf08309cb502b2be5e0deaad3fe"/>
+</record_update>

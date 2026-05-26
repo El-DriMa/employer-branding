@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element audit="true" db_object_id="88a9779f837843502b2be5e0deaad38f" label="EB Post" max_length="40" name="x_2005341_employ_0_eb_post" text_index="true" type="collection">
+        <element label="Scheduled Publish Date" mandatory="true" max_length="40" name="scheduled_publish_date" type="glide_date_time"/>
+        <element choice="1" label="Final Post Type" mandatory="true" max_length="40" name="final_post_type" type="choice">
+            <choice>
+                <element inactive_on_update="false" label="Photo" sequence="2" value="photo"/>
+                <element inactive_on_update="false" label="Text" sequence="0" value="text"/>
+                <element inactive_on_update="false" label="Video" sequence="1" value="video"/>
+            </choice>
+        </element>
+        <element label="Final Content" max_length="200" name="final_content" type="string"/>
+        <element label="EB Request" mandatory="true" max_length="32" name="eb_request" reference="x_2005341_employ_0_eb_request" type="reference"/>
+        <element attributes="edge_encryption_enabled=true" default="javascript:global.getNextObjNumberPadded();" label="Number" max_length="40" name="number" type="string"/>
+        <element choice="3" label="Final Platform" mandatory="true" max_length="40" name="platform" type="choice">
+            <choice>
+                <element inactive_on_update="false" label="LinkedIn" sequence="0" value="linkedin"/>
+                <element inactive_on_update="false" label="Instagram" sequence="3" value="instagram"/>
+                <element inactive_on_update="false" label="Facebook" sequence="1" value="facebook"/>
+                <element inactive_on_update="false" label="Twitter" sequence="2" value="twitter"/>
+            </choice>
+        </element>
+        <index name="index">
+            <element name="eb_request"/>
+        </index>
+    </element>
+</database>

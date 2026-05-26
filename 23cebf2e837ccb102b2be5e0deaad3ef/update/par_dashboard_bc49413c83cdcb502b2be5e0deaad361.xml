@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="par_dashboard">
+    <par_dashboard action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <base_dashboard/>
+        <certified>false</certified>
+        <description/>
+        <experience display_value="Advanced Dashboards">8adc36706f01011089060168e25b3693</experience>
+        <grid>48</grid>
+        <name>Employer Branding Command Center 2</name>
+        <sys_class_name>par_dashboard</sys_class_name>
+        <sys_created_by>aleksandra2</sys_created_by>
+        <sys_created_on>2026-05-21 19:30:37</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>bc49413c83cdcb502b2be5e0deaad361</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_name>Employer Branding Command Center 2</sys_name>
+        <sys_overrides/>
+        <sys_package display_value="Employer Branding" source="x_2005341_employ_0">23cebf2e837ccb102b2be5e0deaad3ef</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Employer Branding">23cebf2e837ccb102b2be5e0deaad3ef</sys_scope>
+        <sys_update_name>par_dashboard_bc49413c83cdcb502b2be5e0deaad361</sys_update_name>
+        <sys_updated_by>aleksandra2</sys_updated_by>
+        <sys_updated_on>2026-05-21 19:30:39</sys_updated_on>
+        <sys_ux_app_config display_value="Advanced Dashboards">02dc36706f01011089060168e25b3691</sys_ux_app_config>
+        <sys_ux_app_route display_value="Employer Branding Command Center 2">c549c13c83cdcb502b2be5e0deaad304</sys_ux_app_route>
+        <sys_ux_macroponent display_value="Employer Branding Command Center 2 default">0149813c83cdcb502b2be5e0deaad3c0</sys_ux_macroponent>
+        <sys_ux_screen display_value="Employer Branding Command Center 2 default">8149813c83cdcb502b2be5e0deaad3ed</sys_ux_screen>
+        <sys_ux_screen_type display_value="Employer Branding Command Center 2">c149813c83cdcb502b2be5e0deaad3ba</sys_ux_screen_type>
+    </par_dashboard>
+</record_update>

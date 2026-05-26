@@ -1,0 +1,107 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update>
+    <sys_ui_list parent="" relationship="" sys_domain="global" table="x_2005341_employ_0_eb_post" version="2" view="RPTba7cb830838dcb502b2be5e0deaad3bc">
+        <sys_ui_list_element action="INSERT_OR_UPDATE">
+            <average_value>false</average_value>
+            <element>number</element>
+            <list_id display_value="x_2005341_employ_0_eb_post" element="NULL" name="x_2005341_employ_0_eb_post" parent="NULL" relationship="NULL" sys_domain="global" view="b67cb830838dcb502b2be5e0deaad3d4">f67cb830838dcb502b2be5e0deaad3d6</list_id>
+            <max_value>false</max_value>
+            <min_value>false</min_value>
+            <position>0</position>
+            <sum>false</sum>
+            <sys_created_by>aleksandra2</sys_created_by>
+            <sys_created_on>2026-05-21 18:34:47</sys_created_on>
+            <sys_id>f67cb830838dcb502b2be5e0deaad3f0</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_updated_by>aleksandra2</sys_updated_by>
+            <sys_updated_on>2026-05-21 18:34:47</sys_updated_on>
+        </sys_ui_list_element>
+        <sys_ui_list_element action="INSERT_OR_UPDATE">
+            <average_value>false</average_value>
+            <element>eb_request</element>
+            <list_id display_value="x_2005341_employ_0_eb_post" element="NULL" name="x_2005341_employ_0_eb_post" parent="NULL" relationship="NULL" sys_domain="global" view="b67cb830838dcb502b2be5e0deaad3d4">f67cb830838dcb502b2be5e0deaad3d6</list_id>
+            <max_value>false</max_value>
+            <min_value>false</min_value>
+            <position>1</position>
+            <sum>false</sum>
+            <sys_created_by>aleksandra2</sys_created_by>
+            <sys_created_on>2026-05-21 18:34:47</sys_created_on>
+            <sys_id>7e7cb830838dcb502b2be5e0deaad3f0</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_updated_by>aleksandra2</sys_updated_by>
+            <sys_updated_on>2026-05-21 18:34:47</sys_updated_on>
+        </sys_ui_list_element>
+        <sys_ui_list_element action="INSERT_OR_UPDATE">
+            <average_value>false</average_value>
+            <element>platform</element>
+            <list_id display_value="x_2005341_employ_0_eb_post" element="NULL" name="x_2005341_employ_0_eb_post" parent="NULL" relationship="NULL" sys_domain="global" view="b67cb830838dcb502b2be5e0deaad3d4">f67cb830838dcb502b2be5e0deaad3d6</list_id>
+            <max_value>false</max_value>
+            <min_value>false</min_value>
+            <position>2</position>
+            <sum>false</sum>
+            <sys_created_by>aleksandra2</sys_created_by>
+            <sys_created_on>2026-05-21 18:34:47</sys_created_on>
+            <sys_id>f27cb830838dcb502b2be5e0deaad3f1</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_updated_by>aleksandra2</sys_updated_by>
+            <sys_updated_on>2026-05-21 18:34:47</sys_updated_on>
+        </sys_ui_list_element>
+        <sys_ui_list_element action="INSERT_OR_UPDATE">
+            <average_value>false</average_value>
+            <element>scheduled_publish_date</element>
+            <list_id display_value="x_2005341_employ_0_eb_post" element="NULL" name="x_2005341_employ_0_eb_post" parent="NULL" relationship="NULL" sys_domain="global" view="b67cb830838dcb502b2be5e0deaad3d4">f67cb830838dcb502b2be5e0deaad3d6</list_id>
+            <max_value>false</max_value>
+            <min_value>false</min_value>
+            <position>3</position>
+            <sum>false</sum>
+            <sys_created_by>aleksandra2</sys_created_by>
+            <sys_created_on>2026-05-21 18:34:47</sys_created_on>
+            <sys_id>7a7cb830838dcb502b2be5e0deaad3f1</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_updated_by>aleksandra2</sys_updated_by>
+            <sys_updated_on>2026-05-21 18:34:47</sys_updated_on>
+        </sys_ui_list_element>
+        <sys_ui_list_element action="INSERT_OR_UPDATE">
+            <average_value>false</average_value>
+            <element>final_content</element>
+            <list_id display_value="x_2005341_employ_0_eb_post" element="NULL" name="x_2005341_employ_0_eb_post" parent="NULL" relationship="NULL" sys_domain="global" view="b67cb830838dcb502b2be5e0deaad3d4">f67cb830838dcb502b2be5e0deaad3d6</list_id>
+            <max_value>false</max_value>
+            <min_value>false</min_value>
+            <position>4</position>
+            <sum>false</sum>
+            <sys_created_by>aleksandra2</sys_created_by>
+            <sys_created_on>2026-05-21 18:34:47</sys_created_on>
+            <sys_id>fe7cb830838dcb502b2be5e0deaad3f1</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_updated_by>aleksandra2</sys_updated_by>
+            <sys_updated_on>2026-05-21 18:34:47</sys_updated_on>
+        </sys_ui_list_element>
+        <sys_ui_list action="INSERT_OR_UPDATE">
+            <average_value>false</average_value>
+            <element/>
+            <max_value>false</max_value>
+            <min_value>false</min_value>
+            <name>x_2005341_employ_0_eb_post</name>
+            <parent/>
+            <position/>
+            <relationship/>
+            <sum>false</sum>
+            <sys_class_name>sys_ui_list</sys_class_name>
+            <sys_created_by>aleksandra2</sys_created_by>
+            <sys_created_on>2026-05-21 18:34:47</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_id>f67cb830838dcb502b2be5e0deaad3d6</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_name>x_2005341_employ_0_eb_post</sys_name>
+            <sys_package display_value="Employer Branding" source="x_2005341_employ_0">23cebf2e837ccb102b2be5e0deaad3ef</sys_package>
+            <sys_policy/>
+            <sys_scope display_value="Employer Branding">23cebf2e837ccb102b2be5e0deaad3ef</sys_scope>
+            <sys_update_name>sys_ui_list_x_2005341_employ_0_eb_post_RPTba7cb830838dcb502b2be5e0deaad3bc</sys_update_name>
+            <sys_updated_by>aleksandra2</sys_updated_by>
+            <sys_updated_on>2026-05-21 18:34:47</sys_updated_on>
+            <sys_user/>
+            <view display_value="Rptba7cb830838dcb502b2be5e0deaad3bc" name="RPTba7cb830838dcb502b2be5e0deaad3bc">b67cb830838dcb502b2be5e0deaad3d4</view>
+            <view_name/>
+        </sys_ui_list>
+    </sys_ui_list>
+</record_update>

@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_ux_applicability_m2m_list">
+    <sys_ux_applicability_m2m_list action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <applicability display_value="Audience for app employer-branding">52d9654c834587502b2be5e0deaad326</applicability>
+        <list display_value="All">dad9654c834587502b2be5e0deaad372</list>
+        <order>100</order>
+        <sys_class_name>sys_ux_applicability_m2m_list</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-05-19 13:57:33</sys_created_on>
+        <sys_id>dad9654c834587502b2be5e0deaad37f</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package display_value="Employer Branding" source="x_2005341_employ_0">23cebf2e837ccb102b2be5e0deaad3ef</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Employer Branding">23cebf2e837ccb102b2be5e0deaad3ef</sys_scope>
+        <sys_update_name>sys_ux_applicability_m2m_list_dad9654c834587502b2be5e0deaad37f</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-05-19 13:57:33</sys_updated_on>
+    </sys_ux_applicability_m2m_list>
+</record_update>

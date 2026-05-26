@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_suggestion_reader_group">
+    <sys_suggestion_reader_group action="INSERT_OR_UPDATE">
+        <click_in_mode>false</click_in_mode>
+        <context_config_id display_value="Employer Branding - Workspace Search">f8d9a14c1a458750097b87ba60fc50fc</context_config_id>
+        <limit>5</limit>
+        <order>500</order>
+        <section_header>Recently viewed</section_header>
+        <suggestion_type>User History Reader Group for Starter Workspace - Workspace Search</suggestion_type>
+        <sys_class_name>sys_suggestion_reader_group</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-05-19 13:57:28</sys_created_on>
+        <sys_id>f8d9e14c50458750eb82d2a9ee40df03</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>User History Reader Group for Starter Workspace - Workspace Search</sys_name>
+        <sys_package display_value="Employer Branding" source="x_2005341_employ_0">23cebf2e837ccb102b2be5e0deaad3ef</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Employer Branding">23cebf2e837ccb102b2be5e0deaad3ef</sys_scope>
+        <sys_update_name>sys_suggestion_reader_group_f8d9e14c50458750eb82d2a9ee40df03</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-05-19 13:57:28</sys_updated_on>
+    </sys_suggestion_reader_group>
+</record_update>

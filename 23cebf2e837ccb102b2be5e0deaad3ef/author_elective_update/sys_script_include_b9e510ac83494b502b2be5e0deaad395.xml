@@ -1,0 +1,111 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_script_include">
+    <sys_script_include action="DELETE">
+        <access>public</access>
+        <active>true</active>
+        <api_name>x_2005341_employ_0.AttachmentChecker</api_name>
+        <caller_access/>
+        <client_callable>true</client_callable>
+        <description/>
+        <mobile_callable>false</mobile_callable>
+        <name>AttachmentChecker</name>
+        <sandbox_callable>false</sandbox_callable>
+        <script><![CDATA[var AttachmentChecker = Class.create();
+AttachmentChecker.prototype = Object.extendsObject(global.AbstractAjaxProcessor, {
+
+    hasAttachment: function() {
+
+        var table = this.getParameter('sysparm_table');
+        var sysId = this.getParameter('sysparm_sys_id');
+
+        if (!table || !sysId)
+            return 'false';
+
+        var att = new GlideRecord('sys_attachment');
+        att.addQuery('table_name', table);
+        att.addQuery('table_sys_id', sysId);
+        att.setLimit(1);
+        att.query();
+
+        return att.hasNext().toString();
+    }
+
+});]]></script>
+        <sys_class_name>sys_script_include</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-05-20 21:08:46</sys_created_on>
+        <sys_id>b9e510ac83494b502b2be5e0deaad395</sys_id>
+        <sys_mod_count>2</sys_mod_count>
+        <sys_name>AttachmentChecker</sys_name>
+        <sys_package display_value="Employer Branding" source="x_2005341_employ_0">23cebf2e837ccb102b2be5e0deaad3ef</sys_package>
+        <sys_policy>protected</sys_policy>
+        <sys_scope display_value="Employer Branding">23cebf2e837ccb102b2be5e0deaad3ef</sys_scope>
+        <sys_update_name>sys_script_include_b9e510ac83494b502b2be5e0deaad395</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-05-20 21:28:58</sys_updated_on>
+    </sys_script_include>
+    <sys_update_version action="INSERT_OR_UPDATE">
+        <action>DELETE</action>
+        <application display_value="Employer Branding">23cebf2e837ccb102b2be5e0deaad3ef</application>
+        <file_path/>
+        <instance_id>20b09fcc1b35b590c84543f4bd4bcbb2</instance_id>
+        <instance_name>dev181809</instance_name>
+        <name>sys_script_include_b9e510ac83494b502b2be5e0deaad395</name>
+        <payload>&lt;?xml version="1.0" encoding="UTF-8"?&gt;&lt;record_update table="sys_script_include"&gt;&lt;sys_script_include action="INSERT_OR_UPDATE"&gt;&lt;access&gt;public&lt;/access&gt;&lt;active&gt;true&lt;/active&gt;&lt;api_name&gt;x_2005341_employ_0.AttachmentChecker&lt;/api_name&gt;&lt;caller_access/&gt;&lt;client_callable&gt;true&lt;/client_callable&gt;&lt;description/&gt;&lt;mobile_callable&gt;false&lt;/mobile_callable&gt;&lt;name&gt;AttachmentChecker&lt;/name&gt;&lt;sandbox_callable&gt;false&lt;/sandbox_callable&gt;&lt;script&gt;&lt;![CDATA[var AttachmentChecker = Class.create();
+AttachmentChecker.prototype = Object.extendsObject(global.AbstractAjaxProcessor, {
+
+    hasAttachment: function() {
+
+        var table = this.getParameter('sysparm_table');
+        var sysId = this.getParameter('sysparm_sys_id');
+
+        if (!table || !sysId)
+            return 'false';
+
+        var att = new GlideRecord('sys_attachment');
+        att.addQuery('table_name', table);
+        att.addQuery('table_sys_id', sysId);
+        att.setLimit(1);
+        att.query();
+
+        return att.hasNext().toString();
+    }
+
+});]]&gt;&lt;/script&gt;&lt;sys_class_name&gt;sys_script_include&lt;/sys_class_name&gt;&lt;sys_created_by&gt;admin&lt;/sys_created_by&gt;&lt;sys_created_on&gt;2026-05-20 21:08:46&lt;/sys_created_on&gt;&lt;sys_id&gt;b9e510ac83494b502b2be5e0deaad395&lt;/sys_id&gt;&lt;sys_mod_count&gt;2&lt;/sys_mod_count&gt;&lt;sys_name&gt;AttachmentChecker&lt;/sys_name&gt;&lt;sys_package display_value="Employer Branding" source="x_2005341_employ_0"&gt;23cebf2e837ccb102b2be5e0deaad3ef&lt;/sys_package&gt;&lt;sys_policy&gt;protected&lt;/sys_policy&gt;&lt;sys_scope display_value="Employer Branding"&gt;23cebf2e837ccb102b2be5e0deaad3ef&lt;/sys_scope&gt;&lt;sys_update_name&gt;sys_script_include_b9e510ac83494b502b2be5e0deaad395&lt;/sys_update_name&gt;&lt;sys_updated_by&gt;admin&lt;/sys_updated_by&gt;&lt;sys_updated_on&gt;2026-05-20 21:28:58&lt;/sys_updated_on&gt;&lt;/sys_script_include&gt;&lt;/record_update&gt;</payload>
+        <payload_hash>-455856066</payload_hash>
+        <record_name>AttachmentChecker</record_name>
+        <reverted_from/>
+        <source>afcebf2e837ccb102b2be5e0deaad3f7</source>
+        <source_table>sys_update_set</source_table>
+        <state>previous</state>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-05-20 21:28:58</sys_created_on>
+        <sys_id>78cad8e483894b502b2be5e0deaad348</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_recorded_at>19e474ab3de0000001</sys_recorded_at>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-05-20 21:28:58</sys_updated_on>
+        <type>Script Include</type>
+        <update_guid>38cad8e4f6894b5075aa5ff3b887eb47</update_guid>
+        <update_guid_history>38cad8e4f6894b5075aa5ff3b887eb47:-455856066,1e6810e06c894b50886503ec6fe36b12:-2037710658,452618ac48494b50b8b49eeaaa95d83a:-693582797</update_guid_history>
+    </sys_update_version>
+    <sys_metadata_delete action="INSERT_OR_UPDATE">
+        <sys_audit_delete/>
+        <sys_class_name>sys_metadata_delete</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-05-20 21:31:56</sys_created_on>
+        <sys_db_object display_value="" name="sys_script_include">sys_script_include</sys_db_object>
+        <sys_id>511b13bdd7a74842801212856e056d81</sys_id>
+        <sys_metadata>b9e510ac83494b502b2be5e0deaad395</sys_metadata>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>AttachmentChecker</sys_name>
+        <sys_package display_value="Employer Branding" source="x_2005341_employ_0">23cebf2e837ccb102b2be5e0deaad3ef</sys_package>
+        <sys_parent/>
+        <sys_policy>protected</sys_policy>
+        <sys_scope display_value="Employer Branding">23cebf2e837ccb102b2be5e0deaad3ef</sys_scope>
+        <sys_scope_delete display_value="">5f8f98f845d74c5081665962d2c2bcc4</sys_scope_delete>
+        <sys_update_name>sys_script_include_b9e510ac83494b502b2be5e0deaad395</sys_update_name>
+        <sys_update_version display_value="sys_script_include_b9e510ac83494b502b2be5e0deaad395">78cad8e483894b502b2be5e0deaad348</sys_update_version>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-05-20 21:31:56</sys_updated_on>
+    </sys_metadata_delete>
+</record_update>

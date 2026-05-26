@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="par_visualization">
+    <par_visualization action="INSERT_OR_UPDATE">
+        <active>false</active>
+        <certified>false</certified>
+        <description/>
+        <macroponent display_value="List">7ff373544303121093711347efb8f23c</macroponent>
+        <name>Scheduled Posts List</name>
+        <properties>{"metrics":[{"aggregateFunction":"COUNT","axisId":"primary","dataSource":"dGFibGV4XzIwMDUzNDFfZW1wbG95XzBfZWJfcG9zdDE3NzkzODg4MjI5NDU1NTE3MzAxOS40NDU0OTYzMDY=","id":"ZEdGaWJHVjRYekl3TURVek5ERmZaVzF3Ykc5NVh6QmZaV0pmY0c5emRERTNOemt6T0RnNE1qSTVORFUxTlRFM016QXhPUzQwTkRVME9UWXpNRFk9MTc3OTM4ODgyMjk0NjM1MDI4MjQ5LjcwNjY5NjMz","numberFormat":{"customFormat":true,"abbreviationEnabled":true,"numberInTooltipsEnabled":true},"durationFormat":{"customFormat":false},"dateFormat":{"customFormat":false},"stringFormat":{"customFormat":false}}],"table":"x_2005341_employ_0_eb_post","columns":"number,eb_request,platform,final_post_type,scheduled_publish_date,final_content","dataSources":[{"allowRealTime":true,"dataCategories":["trend","group","simple"],"filterQuery":"scheduled_publish_dateISNOTEMPTY","id":"dGFibGV4XzIwMDUzNDFfZW1wbG95XzBfZWJfcG9zdDE3NzkzODg4MjI5NDU1NTE3MzAxOS40NDU0OTYzMDY=","isDatabaseView":false,"label":null,"sourceType":"table","tableOrViewName":"x_2005341_employ_0_eb_post"}],"emptyStateAlignment":"vertical-centered","emptyStateContent":"There are no scores available for the selected criteria. Contact your admin for more info.","emptyStateHeading":"No data available.","emptyStateHeadingLevel":3,"emptyStateIllustration":"no-data","enableCustomEmptyState":false,"enableDrilldown":true,"enableRealTimeUpdate":false,"filterConfigurations":"@state.parFilters","followFilters":false,"groupByField":null,"groupBy":null,"hideDotwalk":false,"limit":10,"maxCharLimit":4000,"showColumnFiltering":true,"showColumnGrouping":true,"showColumnReorder":true,"showColumnResizing":true,"showColumnSorting":true,"showFilterIcon":false,"showHeader":true,"headerTitle":"Scheduled Posts List","showHeaderSeparator":false,"showInlineEditing":true,"showLinks":true,"showPersonalization":true,"showViewAll":true,"allowListPagination":true,"preferredVisualizations":["d24d53f60350de7a652caf3188a46ed2"],"showBorder":true,"wrapTitle":false,"showLoadingIndicator":false}</properties>
+        <requested_by/>
+        <scheduled_count>0</scheduled_count>
+        <sys_class_name>par_visualization</sys_class_name>
+        <sys_created_by>aleksandra2</sys_created_by>
+        <sys_created_on>2026-05-21 18:31:25</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>49dedd68a7df0c1638a876d11ec0cb99</sys_id>
+        <sys_mod_count>4</sys_mod_count>
+        <sys_name>Scheduled Posts List</sys_name>
+        <sys_overrides/>
+        <sys_package display_value="Employer Branding" source="x_2005341_employ_0">23cebf2e837ccb102b2be5e0deaad3ef</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Employer Branding">23cebf2e837ccb102b2be5e0deaad3ef</sys_scope>
+        <sys_update_name>par_visualization_49dedd68a7df0c1638a876d11ec0cb99</sys_update_name>
+        <sys_updated_by>aleksandra2</sys_updated_by>
+        <sys_updated_on>2026-05-21 18:40:38</sys_updated_on>
+        <type>List</type>
+    </par_visualization>
+</record_update>
